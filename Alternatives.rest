@@ -1,0 +1,5 @@
+`Caml - GMP`_
+ It's good interface to gmp and mpfr.
+ I referred to it for making this.
+
+.. _`Caml - GMP`: http://www-verimag.imag.fr/~monniaux/programmes.html#Caml
