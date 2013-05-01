@@ -9,3 +9,10 @@ new functions of GMP-5.x
 
 - mpz_mfac_uiui
 - mpz_primorial_ui
+
+new functions of MPFR-3.1.X
++++++++++++++++++++++++++++
+
+- mpfr_frexp
+- mpfr_grandom
+- mpfr_z_sub
