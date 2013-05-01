@@ -1,0 +1,11 @@
+Status
+======
+
+Missing bound functions 
+-----------------------
+
+new functions of GMP-5.x
+++++++++++++++++++++++++
+
+- mpz_mfac_uiui
+- mpz_primorial_ui
