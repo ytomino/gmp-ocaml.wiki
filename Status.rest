@@ -16,3 +16,16 @@ new functions of MPFR-3.1.X
 - mpfr_frexp
 - mpfr_grandom
 - mpfr_z_sub
+
+new functions of MPFR-3.0.X
++++++++++++++++++++++++++++
+
+- mpfr_regular_p
+- mpfr_set_zero
+- mpfr_digamma
+- mpfr_ai
+- mpfr_set_flt
+- mpfr_get_flt
+- mpfr_urandom.
+- mpfr_set_z_2exp
+- mpfr_min_prec
