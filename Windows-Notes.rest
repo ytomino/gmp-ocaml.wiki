@@ -1,0 +1,11 @@
+前提
+====
+
+WindowsにおけるOCamlの不具合はだいたい **flexdll** のせいです。
+
+MPFRとMPCの.DLL
+===============
+
+`MSYS2のpacmanで入るパッケージのMPFRとMPC <http://repo.msys2.org/mingw/i686/>`_ には.DLLが付いてません。
+そしてflexdllはこいつらをスタティックリンクできません。
+自分で ``--enable-shared`` を付けて再ビルドする必要があります。
