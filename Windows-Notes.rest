@@ -1,7 +1,11 @@
-前提
-====
+前提知識として、WindowsにおけるOCamlの不具合はだいたい **flexdll** のせいです。
 
-WindowsにおけるOCamlの不具合はだいたい **flexdll** のせいです。
+ビルド環境
+==========
+
+MSYS2の "MinGW-w64 Win32 Shell" で試してます。Cygwinでも多分OKです。
+
+(Debianの `ocaml-mingw-w64 <https://packages.debian.org/sid/ocaml-mingw-w64>`_ がバージョンアップしてくれさえすれば、Windowsなんか使うよりもクロスコンパイルで楽になるのですが、残念なことに長年 4.01 から更新されていません)
 
 MPFRとMPCの.DLL
 ===============
