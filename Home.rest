@@ -2,3 +2,4 @@ Welcome to the gmp-ocaml wiki!
 
 * [[Alternatives]]
 * [[Status]]
+* [[Windows Notes]]
