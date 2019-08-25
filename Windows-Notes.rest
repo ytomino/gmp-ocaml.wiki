@@ -13,3 +13,6 @@ MPFRとMPCの.DLL
 `MSYS2のpacmanで入るパッケージのMPFRとMPC <http://repo.msys2.org/mingw/i686/>`_ には.DLLが付いてません。
 そしてflexdllはこいつらをスタティックリンクできません。
 自分で ``--enable-shared`` を付けて再ビルドする必要があります。
+
+Windowsでは.DLLのある場所を ``PATH`` に追加する必要があります。
+忘れてバージョン・ビルドオプションの異なる.DLLを読まないように注意。
