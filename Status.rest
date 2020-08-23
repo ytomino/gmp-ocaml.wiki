@@ -29,7 +29,6 @@ hypot          none 4.07
 cosh           none 4.07
 sinh           none 4.07
 tanh           none 4.07
-trunc          none 4.08
 round          none 4.08
 next_after     none 4.08
 copy_sign      none 4.07
