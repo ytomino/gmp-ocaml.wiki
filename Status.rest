@@ -18,6 +18,7 @@ epsilon        none 4.07
 is_finite      none 4.08
 is_infinite    none 4.08
 is_nan         none 4.08
+is_integer     none 4.08
 classify_float none 4.07
 log10          none 4.07
 expm1          none 4.07
