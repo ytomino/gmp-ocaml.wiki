@@ -1,6 +1,54 @@
 Status
 ======
 
+Comparison to the standard library
+----------------------------------
+
+============== ==== =====
+fun\\module    Int  Float
+============== ==== =====
+minus_one      4.08 4.08
+fma            none 4.08
+succ           4.08 4.08
+pred           4.08 4.08
+infinity       none 4.07
+neg_infinity   none 4.07
+nan            none 4.07
+epsilon        none 4.07
+is_finite      none 4.08
+is_infinite    none 4.08
+is_nan         none 4.08
+classify_float none 4.07
+log10          none 4.07
+expm1          none 4.07
+log1p          none 4.07
+acos           none 4.07
+asin           none 4.07
+hypot          none 4.07
+cosh           none 4.07
+sinh           none 4.07
+tanh           none 4.07
+trunc          none 4.08
+round          none 4.08
+next_after     none 4.08
+copy_sign      none 4.07
+sign_bit       none 4.08
+ldexp          none 4.07
+modf           none 4.07
+max_int        4.08 none
+min_int        4.08 none
+max_float      none 4.07
+min_float      none 4.07
+equal          4.08 4.07
+min            none 4.08
+max            none 4.08
+min_max        none 4.08
+min_num        none 4.08
+max_num        none 4.08
+min_max_num    none 4.08
+hash           none 4.07
+============== ==== =====
+
 Missing bound functions 
 -----------------------
 
