@@ -7,7 +7,6 @@ Comparison to the standard library
 ============== ==== =====
 fun\\module    Int  Float
 ============== ==== =====
-minus_one      4.08 4.08
 fma            none 4.08
 succ           4.08 4.08
 pred           4.08 4.08
