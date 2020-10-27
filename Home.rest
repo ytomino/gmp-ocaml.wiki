@@ -1,5 +1,6 @@
 Welcome to the gmp-ocaml wiki!
 
-* [[Alternatives]]
+* [[Build]]
 * [[Status]]
 * [[Windows Notes]]
+* [[Alternatives]]
