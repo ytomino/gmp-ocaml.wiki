@@ -23,7 +23,7 @@ MPC is a bit more complex.
 
 Then, specify ``OCAMLC`` and ``WITH_GMP`` to be used. ::
 
- $ make OCAMLC=$HOME/.opam/4.08.0+32bit/windows-sysroot/bin/ocamlc WITH_GMP=/opt/lib32gmp
+ $ make OCAMLC=$HOME/.opam/4.08.0+32bit/bin/ocamlc WITH_GMP=/opt/lib32gmp
 
 Cross compile
 +++++++++++++
