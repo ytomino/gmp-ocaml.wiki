@@ -19,6 +19,8 @@ Third, prepare 32bit-version libgmp. ::
 MPFR can be compiled in the same way.
 MPC is a bit more complex.
 
+(In Debian, you can get the 32bit-version packages by ``apt-get download libgmp-dev:i386 libmpfr-dev:i386 libmpc-dev:i386`` instead of compiling them yourself.)
+
 Then, specify ``OCAMLC`` and ``WITH_GMP`` to be used. ::
 
  $ make OCAMLC=$HOME/.opam/4.08.0+32bit/windows-sysroot/bin/ocamlc WITH_GMP=/opt/lib32gmp
