@@ -1,11 +1,36 @@
+Compile to the 32 bit binaries on the 64 bit OS (and vice versa) 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+First, setup the multilib-version gcc or clang.
+(e.g. Do ``apt install gcc-multilib`` in Debian.)
+
+Second, setup ocaml for 32bit.
+(e.g. See [[https://github.com/ocaml/ocaml/blob/trunk/INSTALL.adoc]].)
+
+Third, prepare 32bit-version libgmp. ::
+
+ $ tar xf gmp-6.1.2.tar.xz
+ $ mkdir build && cd build
+ $ ../gmp-6.1.2/configure CC='cc -m32' ABI=32 --prefix=/opt/lib32gmp
+ $ make
+ $ make check
+ $ make install
+
+MPFR can be compiled in the same way.
+MPC is a bit more complex.
+
+Then, specify ``OCAMLC`` and ``WITH_GMP`` to be used. ::
+
+ $ make OCAMLC=$HOME/.opam/4.08.0+32bit/windows-sysroot/bin/ocamlc WITH_GMP=/opt/lib32gmp
+
 Cross compile
 +++++++++++++
 
-First, copy the sysroot from the target SDK, and setup binutils and gcc for cross compiling.
-(See [[https://github.com/ytomino/drake/wiki/Setup-cross-compilers]].)
+First, copy the sysroot from the target SDK (including libgmp), and setup binutils and gcc for cross compiling.
+(e.g. See [[https://github.com/ytomino/drake/wiki/Setup-cross-compilers]].)
 
 Second, setup (flexdll and) ocaml for cross compiling.
-(See [[https://github.com/ocaml/ocaml/blob/trunk/INSTALL.adoc]] for 32bit, or [[https://github.com/ocaml-cross/opam-cross-windows/blob/master/README.md]] for Windows.)
+(e.g. See [[https://github.com/ocaml-cross/opam-cross-windows/blob/master/README.md]] for Windows.)
 
 Then, specify ``OCAMLC`` to be used. ::
 
