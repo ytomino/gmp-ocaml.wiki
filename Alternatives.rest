@@ -1,5 +1,9 @@
-`Caml - GMP`_
- It's good interface to gmp and mpfr.
+**mlgmp**
+ - https://github.com/monniaux/mlgmp (latest)
+ - http://www-verimag.imag.fr/~monniaux/programmes.html#Caml (disappeared)
+ Also known as **Caml - GMP**.
+ It's good interface to GMP and MPFR.
  I referred to it for making this.
-
-.. _`Caml - GMP`: http://www-verimag.imag.fr/~monniaux/programmes.html#Caml
+ The files in `examples/mlgmp <https://github.com/ytomino/gmp-ocaml/tree/master/examples/mlgmp>`_ were borrowed from it.
+ However, most of these files do not seem to be included in the latest repository.
+ The license of the older versions was LGPL, and the latest seems to have changed to BSDL.
