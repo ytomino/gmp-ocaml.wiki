@@ -30,7 +30,6 @@ round          none 4.08
 next_after     none 4.08
 copy_sign      none 4.07
 sign_bit       none 4.08
-ldexp          none 4.07
 modf           none 4.07
 max_int        4.08 none
 min_int        4.08 none
